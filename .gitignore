@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+uploads/*
+!uploads/.gitkeep
+public/audio/*
+!public/audio/.gitkeep
+public/feed.xml
+coverage/
+.DS_Store
+Thumbs.db
+npm-debug.log*
